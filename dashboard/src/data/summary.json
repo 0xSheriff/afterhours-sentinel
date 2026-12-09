@@ -1,17 +1,17 @@
 {
-  "version": "1796855688844",
-  "generated_at": "2026-12-09T22:34:48.842Z",
-  "total_records": 47498,
-  "skipped_count": 29494,
-  "evaluated_count": 17993,
+  "version": "1796857516926",
+  "generated_at": "2026-12-09T23:05:16.925Z",
+  "total_records": 47534,
+  "skipped_count": 29515,
+  "evaluated_count": 18008,
   "decision_counts": {
     "LONG": 222,
     "SHORT": 159,
-    "NO_TRADE": 17623,
-    "SKIPPED_NO_ASSET_MATCH": 29494
+    "NO_TRADE": 17638,
+    "SKIPPED_NO_ASSET_MATCH": 29515
   },
   "live": {
-    "total": 47492,
+    "total": 47528,
     "trades_count": 379,
     "wins_count": 258,
     "win_rate": "68.1",
@@ -19,15 +19,15 @@
     "sharpe_ratio": "9.42",
     "max_drawdown_usd": 240.9,
     "max_drawdown_pct": "0.221",
-    "duration_hours": "2030.8",
+    "duration_hours": "2031.3",
     "start_time": 1789544649909,
-    "end_time": 1796855387811,
-    "live_calls": 17126,
+    "end_time": 1796857306819,
+    "live_calls": 17141,
     "fallback_calls": 867,
-    "skipped_calls": 29494,
-    "evaluated_calls": 17993,
+    "skipped_calls": 29515,
+    "evaluated_calls": 18008,
     "live_call_rate": "95",
-    "no_trades": 17619,
+    "no_trades": 17634,
     "open_positions_count": 0
   },
   "backtest": {
